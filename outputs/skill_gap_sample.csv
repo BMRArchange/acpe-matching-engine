@@ -1,0 +1,76 @@
+candidate_id,offer_id,offer_title,requirement_terms_found_in_offer,coverage_ratio,missing_terms_sample,missing_priority_skills,data_confidence
+CAN000000,OFF000581,AGENT DE TRANSIT,2,1.0,[],[],nlp_inferred_from_text
+CAN000000,OFF002118,AGENT DE TRANSIT,2,1.0,[],[],nlp_inferred_from_text
+CAN000000,OFF000067,Agent logistique et Int,3,0.667,['int'],[],nlp_inferred_from_text
+CAN000001,OFF002534,Comptable,6,0.167,"['comptabilite', 'comptable', 'gestion', 'licence', 'syscohada']",['comptabilite'],nlp_inferred_from_text
+CAN000001,OFF002495,Controleur Financier,11,0.091,"['bac', 'comptabilite', 'congo', 'connaitre', 'controleur', 'finances', 'financier', 'matiere', 'moins', 'reglementation']",['comptabilite'],native_skills_field
+CAN000001,OFF002533,Comptable Fournisseur & Immobilisations,12,0.083,"['bac', 'bancaire', 'comptabilite', 'comptable', 'droit', 'fiscalite', 'fournisseur', 'gestion', 'immobilisations', 'obligations', 'ohada']",['comptabilite'],native_skills_field
+CAN000002,OFF000315,Vendeur en bijouterie,2,0.5,['bijouterie'],[],nlp_inferred_from_text
+CAN000002,OFF001653,vendeur,1,1.0,[],[],nlp_inferred_from_text
+CAN000002,OFF000384,Facturière,1,0.0,['facturiere'],[],nlp_inferred_from_text
+CAN000003,OFF001405,Directeurdes Ressources Humaines,3,0.667,['directeurdes'],[],nlp_inferred_from_text
+CAN000003,OFF001097,Agent Ressources Humaines,3,0.667,['agent'],[],nlp_inferred_from_text
+CAN000003,OFF001315,ASSISTANTRESSOURCES HUMAINES,2,0.5,['assistantressources'],[],nlp_inferred_from_text
+CAN000004,OFF001068,Chef de l’Atelier Mécanique,3,0.333,"['chef', 'latelier']",[],nlp_inferred_from_text
+CAN000004,OFF002165,Qualiticiens Certifiés,2,0.0,"['certifies', 'qualiticiens']",[],nlp_inferred_from_text
+CAN000004,OFF001571,ResponsableMécanique,1,0.0,['responsablemecanique'],[],nlp_inferred_from_text
+CAN000005,OFF000942,Electrotechnicien,1,1.0,[],[],nlp_inferred_from_text
+CAN000005,OFF001719,MécanicienBOS,1,0.0,['mecanicienbos'],[],nlp_inferred_from_text
+CAN000005,OFF002165,Qualiticiens Certifiés,2,0.0,"['certifies', 'qualiticiens']",[],nlp_inferred_from_text
+CAN000006,OFF002528,Contrôleur du territoire,15,0.0,"['biologie', 'condition', 'conservation', 'controleur', 'ecologie', 'etudiant', 'foresterie', 'interet', 'master', 'numeriques', 'outils', 'physique']",[],nlp_inferred_from_text
+CAN000006,OFF000317,Assistant comptable,2,0.5,['comptable'],[],nlp_inferred_from_text
+CAN000006,OFF002169,Stage assistant administratif,3,0.333,"['administratif', 'stage']",[],nlp_inferred_from_text
+CAN000007,OFF000359,PISCINISTE,1,0.0,['pisciniste'],[],nlp_inferred_from_text
+CAN000007,OFF002196,SUPERVISEURTRANSIT,1,0.0,['superviseurtransit'],[],nlp_inferred_from_text
+CAN000007,OFF000584,RESPONSABLELOGISTIQUE,1,0.0,['responsablelogistique'],[],nlp_inferred_from_text
+CAN000008,OFF000644,Manœuvre,1,1.0,[],[],nlp_inferred_from_text
+CAN000008,OFF000645,Manœuvre,1,1.0,[],[],nlp_inferred_from_text
+CAN000008,OFF000049,SPECIALISTER.H,1,0.0,['specialister'],[],nlp_inferred_from_text
+CAN000009,OFF000426,SUPPORTS TECHNIQUESICT ET LTC,3,0.0,"['ltc', 'supports', 'techniquesict']",[],nlp_inferred_from_text
+CAN000009,OFF001048,CHARGEDE RELATIONS ET PARTENARIAT,3,0.0,"['chargede', 'partenariat', 'relations']",[],nlp_inferred_from_text
+CAN000009,OFF000067,Agent logistique et Int,3,0.0,"['agent', 'int', 'logistique']",[],nlp_inferred_from_text
+CAN000010,OFF000840,Juriste,1,1.0,[],[],nlp_inferred_from_text
+CAN000010,OFF002009,Assistant.e Juriste,2,0.5,['assistant'],[],nlp_inferred_from_text
+CAN000010,OFF002010,Juriste Immobilier,2,0.5,['immobilier'],[],nlp_inferred_from_text
+CAN000011,OFF001405,Directeurdes Ressources Humaines,3,0.667,['directeurdes'],[],nlp_inferred_from_text
+CAN000011,OFF001097,Agent Ressources Humaines,3,0.667,['agent'],[],nlp_inferred_from_text
+CAN000011,OFF001315,ASSISTANTRESSOURCES HUMAINES,2,0.5,['assistantressources'],[],nlp_inferred_from_text
+CAN000012,OFF001405,Directeurdes Ressources Humaines,3,0.667,['directeurdes'],[],nlp_inferred_from_text
+CAN000012,OFF001097,Agent Ressources Humaines,3,0.667,['agent'],[],nlp_inferred_from_text
+CAN000012,OFF001315,ASSISTANTRESSOURCES HUMAINES,2,0.5,['assistantressources'],[],nlp_inferred_from_text
+CAN000013,OFF000942,Electrotechnicien,1,1.0,[],[],nlp_inferred_from_text
+CAN000013,OFF001564,SUPERVISEURSTRUCTURE,1,0.0,['superviseurstructure'],[],nlp_inferred_from_text
+CAN000013,OFF001571,ResponsableMécanique,1,0.0,['responsablemecanique'],[],nlp_inferred_from_text
+CAN000014,OFF000679,Chauffeur,1,1.0,[],[],nlp_inferred_from_text
+CAN000014,OFF000427,Chauffeur,1,1.0,[],[],nlp_inferred_from_text
+CAN000014,OFF000430,Chauffeur,1,1.0,[],[],nlp_inferred_from_text
+CAN000015,OFF000101,AGENT DE SECURITE,2,1.0,[],[],nlp_inferred_from_text
+CAN000015,OFF001873,AGENT DE SECURITE,2,1.0,[],[],nlp_inferred_from_text
+CAN000015,OFF001284,AGENT DE SECURITE,2,1.0,[],[],nlp_inferred_from_text
+CAN000016,OFF000689,TECHNICIEN INFORMATIQUE,2,1.0,[],[],nlp_inferred_from_text
+CAN000016,OFF002149,Technicien SupportIT,2,0.5,['supportit'],[],nlp_inferred_from_text
+CAN000016,OFF000433,ADMINISTRATEURCYBERSECURITE,1,0.0,['administrateurcybersecurite'],[],nlp_inferred_from_text
+CAN000017,OFF000292,Auditeur Seniors,2,0.0,"['auditeur', 'seniors']",[],nlp_inferred_from_text
+CAN000017,OFF001883,Fiscaliste,1,0.0,['fiscaliste'],[],nlp_inferred_from_text
+CAN000017,OFF002381,Stagiaire Finance,2,0.0,"['finance', 'stagiaire']",[],nlp_inferred_from_text
+CAN000018,OFF000942,Electrotechnicien,1,1.0,[],[],nlp_inferred_from_text
+CAN000018,OFF001564,SUPERVISEURSTRUCTURE,1,0.0,['superviseurstructure'],[],nlp_inferred_from_text
+CAN000018,OFF001571,ResponsableMécanique,1,0.0,['responsablemecanique'],[],nlp_inferred_from_text
+CAN000019,OFF001197,Pompiste,1,1.0,[],[],nlp_inferred_from_text
+CAN000019,OFF000623,POMPISTE,1,1.0,[],[],nlp_inferred_from_text
+CAN000019,OFF001932,POMPISTE,1,1.0,[],[],nlp_inferred_from_text
+CAN000020,OFF001197,Pompiste,1,1.0,[],[],nlp_inferred_from_text
+CAN000020,OFF001932,POMPISTE,1,1.0,[],[],nlp_inferred_from_text
+CAN000020,OFF000623,POMPISTE,1,1.0,[],[],nlp_inferred_from_text
+CAN000021,OFF001197,Pompiste,1,1.0,[],[],nlp_inferred_from_text
+CAN000021,OFF001932,POMPISTE,1,1.0,[],[],nlp_inferred_from_text
+CAN000021,OFF000623,POMPISTE,1,1.0,[],[],nlp_inferred_from_text
+CAN000022,OFF000568,Agent commercial,2,1.0,[],[],nlp_inferred_from_text
+CAN000022,OFF000768,Agent commercial,2,1.0,[],[],nlp_inferred_from_text
+CAN000022,OFF000948,Agent Commercial,2,1.0,[],[],nlp_inferred_from_text
+CAN000023,OFF000644,Manœuvre,1,1.0,[],[],nlp_inferred_from_text
+CAN000023,OFF000645,Manœuvre,1,1.0,[],[],nlp_inferred_from_text
+CAN000023,OFF000049,SPECIALISTER.H,1,0.0,['specialister'],[],nlp_inferred_from_text
+CAN000024,OFF000644,Manœuvre,1,1.0,[],[],nlp_inferred_from_text
+CAN000024,OFF000645,Manœuvre,1,1.0,[],[],nlp_inferred_from_text
+CAN000024,OFF000049,SPECIALISTER.H,1,0.0,['specialister'],[],nlp_inferred_from_text

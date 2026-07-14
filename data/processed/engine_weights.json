@@ -1,0 +1,7 @@
+{
+  "text_similarity": 0.45,
+  "sector_match": 0.25,
+  "location_match": 0.1,
+  "education_fit": 0.1,
+  "contract_fit": 0.1
+}
