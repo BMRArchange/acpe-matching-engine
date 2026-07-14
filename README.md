@@ -27,7 +27,7 @@ acpe_engine/
 ```bash
 pip install -r requirements.txt
 ./run_pipeline.sh
-streamlit run dashboard.py
+streamlit run dashboard.py ou python -m streamlit run dashboard.py --server.headless=true
 ```
 Temps d'exécution mesuré sur cette machine : nettoyage + taxonomie ≈ 5 s, ajustement TF-IDF ≈ 3 s,
 génération des recommandations pour les 41 298 candidats ≈ 113 s, évaluation ≈ 4 s.
